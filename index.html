@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Financial Advisor Chatbot</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="chat-wrapper">
+        <header class="chat-header">
+            <h1>Financial Advisor Chatbot</h1>
+            <p>Ask anything about budgeting, savings and basic investments.</p>
+        </header>
+
+        <main class="chat-container" id="chat-container">
+            <!-- Messages will be added here by JavaScript -->
+        </main>
+
+        <form class="chat-input-area" id="chat-form">
+            <input
+                type="text"
+                id="user-input"
+                placeholder="Type your question..."
+                autocomplete="off"
+                required
+            />
+            <button type="submit">Send</button>
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
